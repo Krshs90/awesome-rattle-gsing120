@@ -23,10 +23,12 @@ Entries marked **(ours)** are built by the maintainers of this list.
 
 ## Tools
 
-- [rattle-kit](https://github.com/gsing120/rattle-kit) - **(ours)** Contract-first Rattle scaffold briefed for an AI agent, with security contract templates.
-- [rattle-ensures](https://github.com/gsing120/rattle-ensures) - **(ours)** Requires/ensures contracts for Python today, runtime checks plus a coverage scanner.
-- [rattle-gate](https://github.com/gsing120/rattle-gate) - **(ours)** CI gate: security-sensitive PRs fail without evidence files.
-- [skill-scan](https://github.com/gsing120/skill-scan) - **(ours)** Safety scanner for agent skills before you install them.
+- [rattle-kit](https://github.com/gsing120/rattle-kit) - **(ours)** The Rattle toolchain flagship: contract-first scaffold briefed for an AI agent, plus `ensures`, `gate`, `review` and `scan` subcommands. Start here to contribute.
+- [rattle-ensures](https://github.com/gsing120/rattle-ensures) - **(ours)** Requires/ensures contracts for Python today, runtime checks plus a coverage scanner. Also in rattle-kit as `rattle-kit ensures`.
+- [rattle-gate](https://github.com/gsing120/rattle-gate) - **(ours)** CI gate: security-sensitive PRs fail without evidence files. Also in rattle-kit as `rattle-kit gate`.
+- [rattle-review](https://github.com/gsing120/rattle-review) - **(ours)** Diff scanner for contract weakening: removed ensures, deleted tests, lowered thresholds. Also in rattle-kit as `rattle-kit review`.
+- [rattle-scan](https://github.com/gsing120/rattle-scan) - **(ours)** Weak-contract scanner: trivial ensures, missing assumptions, TODO proofs, per-file scores. Also in rattle-kit as `rattle-kit scan`.
+- [skill-scan](https://github.com/gsing120/skill-scan) - **(ours)** Safety scanner for agent skills before you install them, plus `agentmd`, `context` and `env` subcommands for agent-tooling hygiene.
 
 ## Learn
 
