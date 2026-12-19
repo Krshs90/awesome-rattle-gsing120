@@ -29,6 +29,11 @@ Entries marked **(ours)** are built by the maintainers of this list.
 - [rattle-review](https://github.com/gsing120/rattle-review) - **(ours)** Diff scanner for contract weakening: removed ensures, deleted tests, lowered thresholds. Also in rattle-kit as `rattle-kit review`.
 - [rattle-scan](https://github.com/gsing120/rattle-scan) - **(ours)** Weak-contract scanner: trivial ensures, missing assumptions, TODO proofs, per-file scores. Also in rattle-kit as `rattle-kit scan`.
 - [skill-scan](https://github.com/gsing120/skill-scan) - **(ours)** Safety scanner for agent skills before you install them, plus `agentmd`, `context` and `env` subcommands for agent-tooling hygiene.
+- [rattle-fuzz](https://github.com/gsing120/rattle-fuzz) - **(ours)** Property/fuzz tests from contract specs: hostile inputs, invariants, exact counterexamples. Also in rattle-kit as `rattle-kit fuzz`.
+- [rattle-mcp](https://github.com/gsing120/rattle-mcp) - **(ours)** MCP server giving coding agents contract templates, a contract checker, and the contract-first brief mid-task. Also in rattle-kit as `rattle-kit mcp`.
+- [rattle-templates](https://github.com/gsing120/rattle-templates) - **(ours)** Twelve security contract templates for trust boundaries, requires/ensures style.
+- [rattle-learn](https://github.com/gsing120/rattle-learn) - **(ours)** Contract-first thinking in six lessons plus a quiz.
+- [rattle-migrate](https://github.com/gsing120/rattle-migrate) - **(ours)** Draft requires/ensures contract stubs for existing Python code.
 
 ## Learn
 
