@@ -34,6 +34,7 @@ Entries marked **(ours)** are built by the maintainers of this list.
 - [rattle-templates](https://github.com/gsing120/rattle-templates) - **(ours)** Twelve security contract templates for trust boundaries, requires/ensures style.
 - [rattle-learn](https://github.com/gsing120/rattle-learn) - **(ours)** Contract-first thinking in six lessons plus a quiz.
 - [rattle-migrate](https://github.com/gsing120/rattle-migrate) - **(ours)** Draft requires/ensures contract stubs for existing Python code.
+- [rattle-guard](https://github.com/Krshs90/rattle-guard) - Finds Rattle contracts that say too little and builds that skip proofs, and shows wrong answers that a contract would accept without proving code.
 
 ## Learn
 
